@@ -1,6 +1,6 @@
 # Nevila Chat • site público
 
-Este diretório é um projeto Next.js autônomo. O destino é **https://nevila.com.br**. Requer Node.js 22 e npm. Não precisa de variáveis de ambiente, acesso ao banco, credenciais, API ou código do aplicativo.
+Este diretório é um projeto Next.js autônomo. O destino é **https://nevilachat.com**. Requer Node.js 22 e npm. Não precisa de variáveis de ambiente, acesso ao banco, credenciais, API ou código do aplicativo.
 
 - `npm ci` instala as dependências a partir do lockfile.
 - `npm run dev` abre o ambiente local na porta 3010.

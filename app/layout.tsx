@@ -3,7 +3,7 @@ import { Nav } from "../components/Nav";
 import { menu, app, register } from "../components/links";
 import { ArrowUpRight } from "lucide-react";
 export const metadata = {
-  metadataBase: new URL("https://nevila.com.br"),
+  metadataBase: new URL("https://nevilachat.com"),
   title: {
     default: "Nevila Chat | Atendimento e automação de vendas",
     template: "%s | Nevila Chat",

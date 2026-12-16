@@ -1,4 +1,4 @@
-# Nevila Chat • nevila.com.br
+# Nevila Chat • nevilachat.com
 
 Público principal — pequenas equipes brasileiras que vendem ou marcam horários por mensagem. A história acompanha uma cliente do primeiro contato à reserva. A experiência deve funcionar sem conta e sem enviar mensagens reais.
 

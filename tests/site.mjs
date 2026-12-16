@@ -31,7 +31,7 @@ try {
     await page.waitForSelector("h1");
     assert.equal(
       await page.locator("link[rel=canonical]").getAttribute("href"),
-      "https://nevila.com.br" + path,
+      "https://nevilachat.com" + path,
     );
     const links = await page
       .locator("a")
